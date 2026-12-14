@@ -1,6 +1,6 @@
 ## 4_bit_Random_Number_Generation_using_SystemVerilog_PG_DD
-## REG NUM :
-## NAME :
+## REG NUM :212226370004
+## NAME : SANTHOSH P
 ## EXPERIMENT – 7 4-bit Random Number Generation using SystemVerilog Constraints and Distribution Verification
 
 ## Aim
@@ -77,6 +77,7 @@ endmodule
 ```
 
 ## OUTPUT 
+<img width="1109" height="624" alt="image" src="https://github.com/user-attachments/assets/521657ac-658a-44ab-88a6-51d972046a7c" />
 
 ## RESULT 
 A SystemVerilog class was successfully designed with range constraints to generate 4-bit random numbers.
